@@ -21,13 +21,13 @@
 - Every CRM build starting from a blank page
 - Inconsistent workflows across teams
 
-## ⚙️ What we built
+## 📦 The templates
 
-**Included**
-- HubSpot pipeline structure
-- Lead qualification workflow
-- Follow-up automation logic
-- GHL lead flow setup
+| Template | Platform | What's inside |
+|---|---|---|
+| [**B2B sales pipeline**](templates/hubspot-sales-pipeline.md) | HubSpot | 7 stages with entry and exit criteria, required properties, stalled-deal automations, day-one reports |
+| [**Lead qualification workflow**](templates/lead-qualification-workflow.md) | HubSpot | Lead status lifecycle, owner rotation, attempt counter, qualified-to-deal and nurture workflows |
+| [**Lead flow & speed-to-lead**](templates/ghl-lead-flow-setup.md) | GoHighLevel | Pipeline, lead sources, instant reply, 7-day follow-up, reminders, no-show recovery, missed-call text-back |
 
 ## 🔄 How it flows
 
