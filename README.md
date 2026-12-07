@@ -51,7 +51,7 @@ classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
 
 We build, clean up and automate CRMs for teams in the US, UK, Australia, Europe and India.
 
-[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com/book-a-call/)
 [![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
 [![Upwork](https://img.shields.io/badge/Hire%20us%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/guidexcrmsolutions/)
