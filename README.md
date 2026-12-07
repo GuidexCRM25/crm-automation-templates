@@ -1,35 +1,61 @@
+<div align="center">
+
+<a href="https://guidexcrm.com"><img src="https://img.shields.io/badge/GuidexCRM-Solutions-0b1f3a?style=for-the-badge" alt="GuidexCRM Solutions"></a>
+
 # CRM Automation Templates
 
-Reusable workflows and automation structures for CRM systems.
+**Proven pipeline and workflow structures we reuse to set CRMs up faster**
+
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1E88E5?style=flat-square)
+
+</div>
+
+| 📋 Project snapshot | |
+|---|---|
+| **Platforms** | HubSpot, GoHighLevel |
+| **Type** | Reusable templates |
+| **Use cases** | Agencies, SaaS, healthcare, real estate |
+
+## 🚧 The challenge
+
+- Every CRM build starting from a blank page
+- Inconsistent workflows across teams
+
+## ⚙️ What we built
+
+**Included**
+- HubSpot pipeline structure
+- Lead qualification workflow
+- Follow-up automation logic
+- GHL lead flow setup
+
+## 🔄 How it flows
+
+```mermaid
+flowchart LR
+A[Template]:::g --> B[Adapt to business]:::g --> C[Deploy]:::g --> D[Faster go-live]:::g
+classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
+```
+
+## 🚀 Results
+
+- ✅ Faster CRM setup
+- ✅ Standardised workflows
+- ✅ Better team efficiency
 
 ---
 
-## 📦 Included
+<div align="center">
 
-- HubSpot Pipeline Structure
-- Lead Qualification Workflow
-- Follow-up Automation Logic
-- GHL Lead Flow Setup
+### Need a system like this?
 
----
+We build, clean up and automate CRMs for teams in the US, UK, Australia, Europe and India.
 
-## 🎯 Purpose
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
+[![Upwork](https://img.shields.io/badge/Hire%20us%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/guidexcrmsolutions/)
 
-Help businesses quickly implement proven CRM automation systems.
+<sub>Built by <a href="https://github.com/GuidexCRM25">GuidexCRM Solutions</a> · Client names are kept confidential</sub>
 
----
-
-## ⚡ Use Cases
-
-- Agencies
-- SaaS
-- Healthcare
-- Real Estate
-
----
-
-## 🚀 Outcome
-
-- Faster CRM setup
-- Standardized workflows
-- Improved efficiency
+</div>
